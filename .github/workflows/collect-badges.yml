@@ -1,0 +1,44 @@
+name: Collect contributor badges
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Rescan every merged PR, not only recent ones"
+        type: boolean
+        default: false
+
+concurrency:
+  group: collect-badges
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect badges into README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BADGE_USER: ${{ github.repository_owner }}
+        run: python -I profile/scripts/collect_badges.py ${{ inputs.full && '--full' || '' }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "Sujit Nirmal"
+          git config user.email "148805811+Blacksujit@users.noreply.github.com"
+          git add README.md profile/badges.json
+          git diff --cached --quiet && exit 0
+          git commit -m "docs: update contributor badges"
+          git pull --rebase
+          git push

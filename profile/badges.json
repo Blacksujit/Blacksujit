@@ -1,0 +1,60 @@
+{
+  "badges": [
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/5%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://github.com/search?q=org:kestra-io+author:Blacksujit+is:pr+is:merged&type=pullrequests",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/kestractl/pull/206#issuecomment-6540900716",
+      "found_at": "2026-10-31T08:00:25Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/10%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://github.com/search?q=org:kestra-io+author:Blacksujit+is:pr+is:merged&type=pullrequests",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/plugin-beam/pull/119#issuecomment-6874223864",
+      "found_at": "2026-11-14T08:00:50Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--AIRBYTE-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://kestra.io/community?from=github-badge",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/plugin-airbyte/pull/241#issuecomment-7415794030",
+      "found_at": "2026-12-04T15:23:55Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/1st%20PR%20MERGED-STORAGE--CLOUDFLARE-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://kestra.io/community?from=github-badge",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/storage-cloudflare/pull/57#issuecomment-7583091637",
+      "found_at": "2026-12-10T10:33:55Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--ANSIBLE-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://kestra.io/community?from=github-badge",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/plugin-ansible/pull/188#issuecomment-7585042129",
+      "found_at": "2026-12-10T11:52:24Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--AI-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://kestra.io/community?from=github-badge",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/plugin-ai/pull/631#issuecomment-7613819808",
+      "found_at": "2026-12-11T07:50:12Z"
+    },
+    {
+      "alt": "Contributor",
+      "image": "https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--MONGODB-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF",
+      "link": "https://kestra.io/community?from=github-badge",
+      "org": "kestra-io",
+      "source": "https://github.com/kestra-io/plugin-mongodb/pull/248#issuecomment-7703478458",
+      "found_at": "2026-12-14T15:05:36Z"
+    }
+  ]
+}
