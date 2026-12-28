@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sujit Nirmal &#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 94, Total Commits  : 2879, Total PRs: 334, Total PRs Merged: 257, Merged PRs Percentage: 76.95, Total PRs Reviewed: 1, Total Issues: 124, Contributed to (last year): 37</desc>
+        <desc id="descId">Total Stars Earned: 94, Total Commits  : 2893, Total PRs: 336, Total PRs Merged: 259, Merged PRs Percentage: 77.08, Total PRs Reviewed: 1, Total Issues: 125, Contributed to (last year): 37</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 55.06696851578823;
+        stroke-dashoffset: 54.97682333395647;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >334</text>
+      >336</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >257</text>
+      >259</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >76.95 %</text>
+      >77.08 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >124</text>
+      >125</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
