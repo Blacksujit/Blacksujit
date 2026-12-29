@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sujit Nirmal &#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 94, Total Commits  : 2893, Total PRs: 336, Total PRs Merged: 259, Merged PRs Percentage: 77.08, Total PRs Reviewed: 1, Total Issues: 125, Contributed to (last year): 37</desc>
+        <desc id="descId">Total Stars Earned: 94, Total Commits  : 2977, Total PRs: 337, Total PRs Merged: 259, Merged PRs Percentage: 76.85, Total PRs Reviewed: 1, Total Issues: 126, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 54.97682333395647;
+        stroke-dashoffset: 54.63176385215758;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >2.9k</text>
+      >3k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >336</text>
+      >337</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >77.08 %</text>
+      >76.85 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -259,7 +259,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >125</text>
+      >126</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
@@ -274,7 +274,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >37</text>
+      >38</text>
     </g>
   </g>
     </svg>
